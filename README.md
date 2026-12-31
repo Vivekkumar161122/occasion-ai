@@ -27,7 +27,7 @@ OccasionAI is an intelligent, creative and privacy-focused event planning assist
 - Multi-currency support (`$ USD`, `€ EUR`, `£ GBP`, `₹ INR`, `C$ CAD`, `A$ AUD`, `¥ JPY`).
 - 1-Click CSV Export for financial auditing.
 
-### 3. ⏱️ Timeline & Run-of-Show Planner
+### 3.  Timeline & Run-of-Show Planner
 - Phase-by-phase planning milestones:
   - **Phase 1**: 6+ Months Out (Pre-Planning)
   - **Phase 2**: 2-3 Months Out (Booking & Details)
