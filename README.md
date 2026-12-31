@@ -1,4 +1,4 @@
-# 🌟 occasion-ai: GenAI - Powered Event Planning Assistant
+#  occasion-ai: GenAI - Powered Event Planning Assistant
 
 [![OccasionAI CI](https://github.com/Vivekkumar161122/occasion-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/Vivekkumar161122/occasion-ai/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -10,7 +10,7 @@ OccasionAI is an intelligent, creative and privacy-focused event planning assist
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
 ### 1. 🎨 GenAI Planning Studio
 - **Curated Theme & Moodboard Generator**: Generates bespoke palettes, decor concepts, culinary menus and lighting setups tailored to the celebration vibe.
