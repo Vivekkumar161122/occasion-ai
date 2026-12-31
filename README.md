@@ -42,7 +42,7 @@ OccasionAI is an intelligent, creative and privacy-focused event planning assist
 - One-click contact action triggers (`tel:` call, `mailto:` email and sanitized external website links).
 - Deposit tracking, contract notes and quoted vs agreed rates.
 
-### 5. 🔒 Security & Privacy (100% Client-Side)
+### 5.  Security & Privacy (100% Client-Side)
 - **Zero Data Leakage**: All event plans, budgets, and guest information remain strictly on your local browser.
 - **API Key Safety**: User-supplied Gemini keys are never sent to third-party tracking servers; they communicate solely with official Google API endpoints.
 - **Strict Input Sanitization**: Custom XSS sanitization engine strips malicious script tags, iframes, inline handlers and invalid protocols.
