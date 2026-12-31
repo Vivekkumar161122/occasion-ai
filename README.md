@@ -94,7 +94,7 @@ Test coverage includes:
 
 ---
 
-## ⚡ Deployment (Vercel-Friendly)
+##  Deployment (Vercel-Friendly)
 
 OccasionAI is 100% platform-independent and pre-configured for Vercel deployment with `vercel.json`:
 
