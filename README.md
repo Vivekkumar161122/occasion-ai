@@ -76,7 +76,7 @@ Visit `http://localhost:5173` in your browser.
 
 ---
 
-## 🧪 Testing
+##  Testing
 
 OccasionAI includes a comprehensive Vitest unit and integration test suite:
 
