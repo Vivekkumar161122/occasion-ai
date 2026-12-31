@@ -57,7 +57,7 @@ OccasionAI is an intelligent, creative and privacy-focused event planning assist
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Installation
 ```bash
