@@ -48,7 +48,7 @@ OccasionAI is an intelligent, creative and privacy-focused event planning assist
 - **Strict Input Sanitization**: Custom XSS sanitization engine strips malicious script tags, iframes, inline handlers and invalid protocols.
 - **Sanitized Backup & Restore**: Export and import full event states as JSON with sensitive keys automatically redacted.
 
-### 6. ♿ Accessibility (WCAG 2.1 AA Compliant)
+### 6.  Accessibility (WCAG 2.1 AA Compliant)
 - Semantic HTML5 structure (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<dialog>`).
 - Visible `:focus-visible` focus rings across all interactive controls.
 - ARIA live announcements for real-time status updates and notifications.
