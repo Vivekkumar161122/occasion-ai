@@ -39,7 +39,7 @@ OccasionAI is an intelligent, creative and privacy-focused event planning assist
 
 ### 4. 🤝 Vendor Directory & Checklist
 - Service directory organized by category and status (`Researching`, `Inquired`, `Quoted`, `Contract Signed`, `Deposit Paid`, `Fully Paid`, `Declined`).
-- One-click contact action triggers (`tel:` call, `mailto:` email, and sanitized external website links).
+- One-click contact action triggers (`tel:` call, `mailto:` email and sanitized external website links).
 - Deposit tracking, contract notes, and quoted vs agreed rates.
 
 ### 5. 🔒 Security & Privacy (100% Client-Side)
