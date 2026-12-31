@@ -20,7 +20,7 @@ OccasionAI is an intelligent, creative and privacy-focused event planning assist
 - **1-Click "Apply to Event"**: Automatically injects AI-generated budget items, timeline milestones and vendor checklists directly into your active event with a single click.
 - **Hybrid AI Engine**: Supports both **Google Gemini 2.5 API** (BYO key) and a **Built-in Offline Creative Engine** that generates high-fidelity event blueprints with zero external dependencies and zero API keys needed.
 
-### 2. 💰 Intelligent Budget Tracker
+### 2.  Intelligent Budget Tracker
 - Target budget vs itemized actual spend tracking with real-time variance calculations.
 - Category spending progress meters (Venue, Catering, Decor, Entertainment, Photo/Video, Permits etc.).
 - Visual budget health indicators (`Safe`, `Warning`, and `Over Budget Alert`).
