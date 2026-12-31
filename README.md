@@ -12,7 +12,7 @@ OccasionAI is an intelligent, creative and privacy-focused event planning assist
 
 ##  Key Features
 
-### 1. 🎨 GenAI Planning Studio
+### 1. GenAI Planning Studio
 - **Curated Theme & Moodboard Generator**: Generates bespoke palettes, decor concepts, culinary menus and lighting setups tailored to the celebration vibe.
 - **Smart Budget Allocation Advisor**: Recommends optimized percentage allocations and dollar amounts across venues, catering, entertainment and decor along with event-type-specific cost-saving tactics.
 - **Run-of-Show & Hourly Schedule Builder**: Formulates timed day-of execution timelines to ensure zero delays during key moments.
